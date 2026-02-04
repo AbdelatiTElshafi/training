@@ -1,0 +1,984 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sysmac schemaVersion="1">
+  <Entity type="Solution" subtype="" id="07688144-b6a0-4a75-a1b6-542fa4864355" name="Omron Training" version="0" dateCreated="02/03/2026 13:34:57" trackingId="a050de8c-8e15-408c-bda5-f290da1e74b3">
+    <AccessInfos />
+    <ChildEntities>
+      <Entity type="SolutionCustomColors" subtype="" id="a6829315-eff9-4bf9-a448-7dbe216f2c75" name="" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 13:34:57" trackingId="505d191d-2135-4309-89f5-d60a6589f1ee">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="EntityDefinedColor" subtype="" id="13f46956-37fe-4b50-9505-b6e008099bdc" name="EntityDefinedColor" version="0" dateCreated="02/03/2026 13:34:57" trackingId="35ba4e7e-13a8-401d-9a34-d2b8b1875633">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="EntityDefinedCheckBox" subtype="" id="59d9012c-4f6c-4940-8aaa-0a88303e1d99" name="EntityDefinedCheckBox" version="0" dateCreated="02/03/2026 13:34:57" trackingId="8865df8f-9790-433b-b8ea-62575a0137ce">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="ProjectShortcut" subtype="" id="aac980cd-8496-440b-b266-0951b9d1b1cd" name="Project shortcut items" version="0" dateCreated="02/03/2026 13:34:57" trackingId="c1dc418e-e504-4a10-a84b-034c0b925e08" SDName="Project shortcut items">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="VirtualDisplaySetting" subtype="" id="d3bc3f9b-0f3b-4fbc-9ba4-46f960fe1115" name="3DVisualizerSettings" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 13:34:57" trackingId="dc522dbc-2bd4-4c70-b26e-775ad3faaab6">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="Sharing" subtype="" id="701ff95c-2b6f-4e65-9ee2-c43ccda9af4c" name="EntitySharing" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 13:34:57" trackingId="f36bfceb-5221-4f6f-84bd-3ee2a978f9a4" SDName="Sharing setting between devices">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="Watch" subtype="MCWatchSubType" id="570263ed-fc28-4454-bdd9-2b6dbcba099f" name="Watch (Project)" version="0" dateCreated="02/03/2026 13:34:57" trackingId="25d55f0f-ee99-4223-9073-012be0f1b6d3">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="Device" subtype="NJ501" id="a1b231f4-93d3-462e-848c-5e83363dfc6e" name="new_Controller_0" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 14:10:16" trackingId="60e13218-c3b9-44ee-b576-5ad3cc8106f2" hash="126df216d7273e373344394f2e07dc87" DHS="1bbf2e366d29ed03abe59c9563f4c6af" TH="33fb288cabad9dfe7a72097ba4392195">
+        <AccessInfos />
+        <ChildEntities>
+          <Entity type="Watch" subtype="" id="8b11c92e-77ce-4417-86d5-693605a80b80" name="Watch" version="0" dateCreated="02/03/2026 13:34:57" trackingId="f486e6ff-6386-4ed8-b1b8-ddb86c14f2db">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="CommsSettings" subtype="" id="ee48e73a-a73e-4f1f-8de3-769996358e76" name="Communications Settings" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 13:34:57" trackingId="ec272422-3530-4980-8a06-8b9917f15309">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="NexEcatConfiguration" subtype="EcatConfigurationSubstance" id="895ed4c8-9036-4e79-8e0c-b9a43108143e" name="EtherCAT" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 14:10:16" trackingId="4d66bb6e-ef1a-4289-b973-55164c47ea15" DN="EtherCAT Network Configuration and Unit Operation Settings" SDName="EtherCAT Configuration" hash="5aa00fc0e0678803703bb595bf18f1dc">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="NexEcatConfiguration" subtype="EcatConfigurationProxy" id="57319012-f401-454b-92f3-5f72f7ae04e4" name="EtherCAT" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 14:10:16" trackingId="7189b006-a63a-438c-80cd-98773a3a39f2" DN="EtherCAT" SDName="EtherCAT Configuration and Setup" hash="aae5b7051fd0179c8689e568766206f7">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="NexEcatConfiguration" subtype="NXBusCoupler" id="e5db58f9-7448-4380-90bd-4f507b8360a8" name="EcatCoupler0" version="0" dateCreated="02/03/2026 14:02:25" dateLastModified="02/03/2026 14:10:16" trackingId="b962ad22-5122-4014-b281-b0463a4bf56a" SDName="Node3 : NX-ECC203 (E003)" hash="c2b9de5adf9a0641e56f2c1d70f7bc69">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="NexEcatNXBus" subtype="Parameters" id="f1a72b7a-400f-4cb6-bf1f-2f527d2ee692" name="Unit Operation Settings" version="0" dateCreated="02/03/2026 14:02:25" dateLastModified="02/03/2026 14:02:25" trackingId="7cc14a4d-7b62-4778-8d82-955898705a98">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="NexNXBusConfiguration" subtype="MasterUnit" id="7b90ac2f-1a43-4869-b38a-3a1dd9631134" name="Master unit" version="0" dateCreated="02/03/2026 14:02:25" dateLastModified="02/03/2026 14:02:25" trackingId="5e6abb0d-7fb3-4aa7-b132-4a62b3f1238c">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="NexNXBusConfiguration" subtype="SlaveTerminal" id="72fd0b50-7899-4eaf-94ca-644b926dc249" name="SlaveTerminal" version="0" dateCreated="02/03/2026 14:02:25" dateLastModified="02/03/2026 14:10:16" trackingId="0c77ad0f-96a5-40b1-8b36-3cf574e6aff4" hash="1e45d55f5f60eb880961aa9ffea51d36">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="Device" subtype="NES" id="2d0ab564-4929-48b9-88fe-42d24d9303bf" name="new_SafetyCPU0" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="eb9725c9-2c24-4360-8fd4-068225a448ab" hash="0aaf2f1e8db17179de13b5537f484221">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="Watch" subtype="" id="c96fa0bc-92b9-4d1c-b7d6-ad382d76fbc1" name="Watch" version="0" dateCreated="02/03/2026 14:02:26" trackingId="f599f4b2-40c8-4bd9-a22a-e7dda5a9e905">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="CommsSettings" subtype="" id="03acf383-6d26-4bff-a52e-262f2ba384e4" name="Communications Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="71c1fd4f-bae0-4f6e-89cd-b653e8edbae2">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetyProperties" subtype="Viewer" id="3487f8bd-00c6-4fa6-9a0a-169c80eedb6f" name="Safety Properties" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="beaaa6fb-7daa-4855-8693-7bd4335ab2e3">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetyProjectOption" subtype="" id="71e56cbb-84b6-4d57-9e85-e9d126e196c7" name="SafetyProjectOption" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="6906967c-672d-4d47-9f6c-75c11f69bd09">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="AutomaticTestSettings" subtype="" id="1451d7e7-3f5a-4920-ba0d-349573c5bfc9" name="Simple Automatic Test Result" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="001850ef-f855-44b3-bf32-9a11b1fcc2cc">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="NesCommunications" id="3e23f5ab-03f7-4dce-b9e2-c86485720f1a" name="Communications" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="defa0940-7564-4dcf-87a6-a29c0f6156fe" DN="Communications">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="Group" subtype="NesSafetyCommunications" id="ff725c61-70a9-435c-829a-344ee6e2a281" name="Safety" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="155ef437-8523-40db-970d-f649a723ec98" DN="Safety">
+                            <AccessInfos />
+                            <ChildEntities>
+                              <Entity type="SafetyMasterConfiguration" subtype="" id="694ad45e-a184-432c-8161-b239f7ab2153" name="Safety I/O" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="311719b9-7fbc-4110-9847-5876cb490894" DN="Safety I/O">
+                                <AccessInfos />
+                                <ChildEntities>
+                                  <Entity type="LogicalExchangeDevicesData" subtype="SafetySlavesData" id="ad26ba28-3ff3-45d5-902b-844b0656f0e6" name="DeviceNes.SafetySlaves.SlaveAdditionalData" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="df0f7b55-7af2-4105-94d0-8d9308c22e86" hash="81445355c2331e8e8314bb28bd85c214">
+                                    <AccessInfos />
+                                    <ChildEntities />
+                                  </Entity>
+                                  <Entity type="LogicalExchangeDevice" subtype="SafetySlave" id="674d804b-9015-4bfa-a7e9-3f4986056d2d" name="Instance0" version="0" dateCreated="02/03/2026 14:02:33" dateLastModified="02/03/2026 14:10:16" trackingId="fc0bebd4-6a49-4975-99fb-571df34e2de0" hash="d605a7853595d52b16e282924c097a66">
+                                    <AccessInfos />
+                                    <ChildEntities>
+                                      <Entity type="SafetySlaveUnitParameters" subtype="SafetySlaveUnitParametersSubType" id="d0900aac-e998-4079-8ac9-b6b20350d73b" name="Parameters" version="0" dateCreated="02/03/2026 14:02:33" dateLastModified="02/03/2026 14:02:33" trackingId="eff45481-7e4e-42d6-ad88-6a669542d08a" DN="Parameters">
+                                        <AccessInfos />
+                                        <ChildEntities />
+                                      </Entity>
+                                      <Entity type="MotionSafetyMonitoring" subtype="" id="69d70f57-912d-42a9-8721-01e9a5edf7ad" name="Monitor I/O terminals" version="0" dateCreated="02/03/2026 14:02:33" dateLastModified="02/03/2026 14:02:33" trackingId="07dbab7d-9068-4dfe-9dc6-b644e6191255">
+                                        <AccessInfos />
+                                        <ChildEntities />
+                                      </Entity>
+                                    </ChildEntities>
+                                  </Entity>
+                                  <Entity type="LogicalExchangeDevice" subtype="SafetySlave" id="585fe7cb-dff7-46ad-abf6-7a9336a19604" name="Instance1" version="0" dateCreated="02/03/2026 14:02:34" dateLastModified="02/03/2026 14:10:16" trackingId="d9f92f0c-16e4-418b-a700-06addd4e3d9f" hash="d776c653df044e2286c4fb11cf61ef7b">
+                                    <AccessInfos />
+                                    <ChildEntities>
+                                      <Entity type="SafetySlaveUnitParameters" subtype="SafetySlaveUnitParametersSubType" id="a9b81274-87fe-4e59-be06-a3e614bc7156" name="Parameters" version="0" dateCreated="02/03/2026 14:02:34" dateLastModified="02/03/2026 14:02:34" trackingId="c4931678-d41f-4da7-a247-3916b3ccbf5b" DN="Parameters">
+                                        <AccessInfos />
+                                        <ChildEntities />
+                                      </Entity>
+                                      <Entity type="MotionSafetyMonitoring" subtype="" id="b2900275-c4e5-4a7d-97f3-9fcbaa8ac267" name="Monitor I/O terminals" version="0" dateCreated="02/03/2026 14:02:34" dateLastModified="02/03/2026 14:02:34" trackingId="3f664c33-8920-4051-b6e3-a19bea53ed9f">
+                                        <AccessInfos />
+                                        <ChildEntities />
+                                      </Entity>
+                                    </ChildEntities>
+                                  </Entity>
+                                </ChildEntities>
+                              </Entity>
+                            </ChildEntities>
+                          </Entity>
+                          <Entity type="Group" subtype="NesStandardCommunications" id="38b484bc-c144-44d8-82cf-db137dc1e71c" name="Standard" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="18fa89ee-2b8d-46eb-ad5b-81af13b200a6" DN="Standard">
+                            <AccessInfos />
+                            <ChildEntities>
+                              <Entity type="Group" subtype="NesStandardSlaves" id="0a3150c7-f8cb-4062-9e97-b9cc889c59c4" name="Slave I/O" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="93214832-cc27-4727-a87b-f21f83533123" DN="Slave I/O">
+                                <AccessInfos />
+                                <ChildEntities>
+                                  <Entity type="StandardSlave" subtype="Editor" id="0a6867c5-87fd-43aa-9c65-c8d6613a8ae2" name="Exposed Variables" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="d82234eb-cb64-4695-9968-cf3a4697aa10" DN="Exposed Variables">
+                                    <AccessInfos />
+                                    <ChildEntities />
+                                  </Entity>
+                                </ChildEntities>
+                              </Entity>
+                            </ChildEntities>
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="SafetyTasks" subtype="" id="01257a60-acbe-4a77-8e92-a8ba9f91e743" name="Safety Task" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="3ec962f1-5701-44f0-bae3-cc3f7dea726f" DN="Task Settings" hash="5927a87bb82e529f649e24ad0fcda471">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="IOMap" subtype="" id="75c1fe5e-bbd1-485a-af98-4740b7b7eb55" name="I/O Map" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="56f5811d-5640-4347-9488-b6048e01b244" DN="I/O Map">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="SafetyPous" id="d4af9171-ca1e-4213-ab14-09318f06267a" name="POUs" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="36e56d50-7529-47ef-823a-36701d8a6da8" DN="POUs">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="Group" subtype="SafetyPrograms" id="31ba094f-43b8-4e90-b903-55cb8e91df35" name="Programs" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="a8f2e60e-dd69-48ac-b41d-1b4fa257adbc" DN="Programs">
+                            <AccessInfos />
+                            <ChildEntities>
+                              <Entity type="Program" subtype="FBDExtended" id="a004fed1-44e3-4343-a7ea-89bdfe3426ed" name="Program0" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:10:16" author="abdel" trackingId="a938b2aa-db1c-458e-ae67-c65dd96b90ce" DN="Program0" hash="7816d3ae9f7608620ca6fe0c212504fd">
+                                <AccessInfos />
+                                <ChildEntities>
+                                  <Entity type="Variables" subtype="SafetyExtendedProgramLocal" id="765c3ffa-cd53-48e6-b199-16146846de8b" name="Variables" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:02:31" trackingId="60274f5b-eb2a-4e6e-a90f-540c66a575e8">
+                                    <AccessInfos />
+                                    <ChildEntities />
+                                  </Entity>
+                                  <Entity type="PouBody" subtype="FBDExtended" id="2e6f8f17-a87f-4b16-a3ed-70ffcbc313ee" name="Program" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:02:31" trackingId="61a50e1f-c3d2-4bb9-8532-22c35c42f223">
+                                    <AccessInfos />
+                                    <ChildEntities />
+                                  </Entity>
+                                </ChildEntities>
+                              </Entity>
+                            </ChildEntities>
+                          </Entity>
+                          <Entity type="Group" subtype="SafetyFunctionBlocks" id="bad744fb-9d2d-4550-bf09-5f1998ded789" name="Function Blocks" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="fd0d615c-a2a0-440b-b336-bb9bd4635e66" DN="Function Blocks">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="Group" subtype="SafetyIecData" id="60c0f53c-ff00-472b-acc9-e33ef4be0da0" name="Data" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="d9392ea2-e5f6-4b39-9c79-2269642af9cb" DN="Data">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="Variables" subtype="SafetyGlobal" id="2964c3d4-b5d4-4be0-9d8f-06fffe1e2dcb" name="GVL" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="db0c64e1-0013-4164-9332-2fbd89a73b55" DN="Global Variables" hash="9af22306664c10af157600ad0dce6f67">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="SafetyTaskGroup" subtype="" id="b1f8512f-d830-449f-96e8-2b0745e593b3" name="Safety Task" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="78fc9cba-0bc6-4fb6-9218-ccba717bcf29" DN="Safety Task">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="SafetyTask" subtype="" id="f838dc2f-9e0c-4f97-b0f8-0d0d0e0948be" name="Program0" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:10:16" trackingId="92903348-3249-445b-a314-843ec1f9faab" DN="Program0">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="SafetyApplication" subtype="" id="cac32dce-0e76-4119-bdc3-8669f914fc5f" name="SafetyApp" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="2cc49743-778e-4278-83b9-fc20531f80b8" hash="db3de835eb70d38fd29db7ffe8d2c1b3">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetyFiles" subtype="" id="dc075101-469f-40fc-b8fa-6ddbd1079bbe" name="files" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="4f570997-96a6-4df7-86fc-da004452245a" hash="18e82ad27226490e02c81c2c5e7dd6e3">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="NesMemoryUsage" subtype="" id="c1dfcc90-0b22-4737-ad63-61a1e329209c" name="NES Memory Usage" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="495e2506-92cd-482c-815f-dc85feffb211">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetyDevice" subtype="" id="f655cb02-10d9-4089-9f1b-8238b910d6ea" name="new_SafetyCPU0" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="5e227e8e-2401-447a-b86b-9c269d048684" hash="0363546b669e184e7b7e83191bd283c4">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetyLogic" subtype="" id="66909450-7ab0-4609-beef-c003aaecf556" name="SafetyLogic" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="cd038d61-477d-4e97-b9fd-5e315060983e" hash="a23cf471d11815705f5b59f46c952b28">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="LogicalExchange" subtype="" id="f749461c-90a8-4a9b-8aff-902339acf746" name="Logical I/Os" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="d8c227f6-8f24-4b06-80ab-1f5efbe4e86e" hash="8ad9744c341914e721464d3a4ba23c6e">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="NesCommunicationSetupEntityType" subtype="" id="20060a20-93d5-4f58-b9e4-5d35d46a7a36" name="NesCommunicationSetupEntity" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="7afd92fb-3fa6-414d-bd46-fa0a5575066d" hash="c9ae3250a7c63e8df5c388c30117cc21">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetySimulationInitialValueSettings" subtype="" id="f04798c4-4bd1-45df-acef-669bf5b2b0d0" name="Initial Value Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="114edb2c-fda0-47fb-8de1-f7b31c347f12" hash="8cff5f55461c831d24448e9e1ec1c3e2">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="SafetySimulationFeedbackSettings" subtype="" id="5cb115a3-70b5-4623-94d1-de524055f044" name="Feedback Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="2c02e01b-9383-4f99-9fe6-8b0d805aa373">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="NexNXBusConfiguration" subtype="NXUnitParameters" id="9a03b026-2f68-4e12-8444-1e0a858ac04d" name="Unit operation settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="e0073dbb-2dc9-4af4-a01e-ff990e4bf7f6">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                  <Entity type="NexNXBusConfiguration" subtype="NXUnit" id="6a332882-3566-4fca-9e15-33e525d6d360" name="NXUnit0" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:10:16" trackingId="993770eb-45da-4232-a38a-b67c4fe04d9d" DN="Unit 2 : NX-SID800 (N2)" hash="eb0a1e1d8c9f434d505095b4c7d574ae">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="NexNXBusConfiguration" subtype="NXUnitParameters" id="75fa7767-c3ae-417f-98e7-77f95d7f4a7c" name="Unit operation settings" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:02:31" trackingId="058bb8f7-1881-4af8-87f5-2a71c76642af">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                  <Entity type="NexNXBusConfiguration" subtype="NXUnit" id="e717f312-59f9-42b2-b4ec-8f06ff111833" name="NXUnit1" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:10:16" trackingId="6d65329f-d63e-4837-b995-1c1267bb080c" DN="Unit 3 : NX-SOD400 (N3)" hash="3685023dab878fffb2c3711d4de3359d">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="NexNXBusConfiguration" subtype="NXUnitParameters" id="d52ece74-255f-4232-8b69-ef239c5fae81" name="Unit operation settings" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:02:31" trackingId="9221319f-fdf5-48aa-9bc5-04b0a0929719">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                  <Entity type="NexNXBusConfiguration" subtype="NXUnit" id="cc1ba02b-a188-4dc2-aa9d-64e7d1b71a18" name="NXUnit2" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:10:16" trackingId="6bad1654-271e-43d9-b48e-b68bb4e47012" DN="Unit 4 : NX-ID4442 (N4)" hash="2b60c9912853e027931363a56f0a5627">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="NexNXBusConfiguration" subtype="NXUnitParameters" id="3755912a-25bb-41a2-b9c4-0bb8018c8762" name="Unit operation settings" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:02:31" trackingId="c34f09a2-b1f6-4a06-9f45-bb96d64ba035">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                  <Entity type="NexNXBusConfiguration" subtype="NXUnit" id="1692bf88-3bca-430e-898c-7bb3e51ca33e" name="NXUnit3" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:10:16" trackingId="61afb688-a59b-4973-9c6d-d1288cf2704d" DN="Unit 5 : NX-OD4256 (N5)" hash="3d03a599e51787c1489c8b10f2efbb8b">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="NexNXBusConfiguration" subtype="NXUnitParameters" id="9dc88b7c-099a-489d-8fb3-a6d6f6a2c1bb" name="Unit operation settings" version="0" dateCreated="02/03/2026 14:02:31" dateLastModified="02/03/2026 14:02:31" trackingId="209c8968-f251-45b6-8af7-9aa16d4b8c63">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="Servo" subtype="NexECAT" id="0bcb6062-78a2-4b10-9068-e6822a472e47" name="NexECAT0" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="d1e2edb0-0877-4700-b191-c424ba0a0bfd" SDName="Node1 : R88D-1SN01H-ECT (E004)" hash="49355e4cf4aab47595db5001c3b52743">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="Device" subtype="Drive_R88D-1SN-ECT_1_DOT_1x" id="df6109c9-5240-4fe7-98a6-7751f9dfd34f" name="E004" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="2f093df0-52f7-4349-b687-8b8309a9c96e" hash="410809256749ea2e857673aaa2b02dea">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="DriveConnectionType" subtype="DriveConnectionType" id="1ffe20fd-d47e-4a23-9b64-8b3c62c8d6d8" name="" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="434698c9-a952-40be-a82a-0564289dd6ab" hash="a01e4133843e94bfb54bf4e791b0b342">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="TopologyEntityType" subtype="TopologySubtype" id="65aeddea-c718-45b1-a937-a833291d16e7" name="" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="0e10fb5e-a1c0-4341-b7cb-2da2e1ca53a8" hash="3b203ea9a1015e3e0db562f2976a5d0a">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="Parameters" id="18022c3e-c6f0-4170-91eb-64174781d139" name="Parameters" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 15:19:05" trackingId="c1491f56-69ca-4fea-b05f-665d1fa284eb" DN="Parameters" hash="1744066d2ac27879313836123f84318a">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="Parameters" subtype="ParametersSettings" id="0033a16f-178f-4e2a-a991-6b9e47e07256" name="Parameters" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="c3ec4f9f-e11f-4180-ad94-b87c9c28612f">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="Parameters" subtype="UserSelectionListCollection" id="e6ffd505-947c-4d51-a6fb-dd925e5cee01" name="Parameters" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="ae37b87a-c776-497f-a88e-724263e8c0a7">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="Group" subtype="MultiDrive" id="3ef1b8e0-dfa5-4a85-972c-ef3bf3ee2ea2" name="Drive Setting Table" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="65bda558-fedc-4300-ab98-25d6910dfe5a">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="Alarms" id="15dfe717-5723-45ba-a648-2ced7cb89586" name="Troubleshooting" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="0f230833-0420-4d9c-aaa1-dcbd50b6222b">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="DataTrace" subtype="NXDstFFT" id="85dd9d88-2731-40e4-a119-c507a13f2d29" name="FFT" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="74c32b9a-d15f-41af-bba2-d881b6aae478" DN="FFT">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="DataTraceConfig" subtype="NXDstFFT" id="e5ec88cd-0b42-4825-8375-dc60b787f3ad" name="Config" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="e584a137-4847-4222-adee-1469afbfca9d">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceSet" subtype="" id="cd58fba2-1272-468a-bba1-691bfcd1a235" name="DataTraceSet" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="e97b97a8-2a89-408c-8b0b-5e4fd562a16a">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceResults" subtype="Internal" id="37b0b338-972c-45c4-a27c-78abf3c9fc17" name="DataTraceResults" version="0" dateCreated="02/03/2026 14:02:26" trackingId="bd5ab70c-51bc-412b-bb77-719e6dbc784b">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceResults" subtype="External" id="e1483968-89ca-4c0a-a209-eb85a721c43d" name="ExternalDataTraceResults" version="0" dateCreated="02/03/2026 14:02:26" trackingId="6a5b5087-cb4d-4f05-9066-18b98a6db9ba">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceEnvironment" subtype="" id="f8363fed-0e48-436b-bd66-79707214d454" name="DataTraceEnvironment" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="cdad92b5-f979-4886-bc0e-16a4afec9ffc">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="HistoryConfig" subtype="" id="82666928-317b-4607-8fa1-e8fa93e1cc8c" name="HistoryConfig" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="f4bac780-0e46-4a90-bee0-59477f857d70">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="HistoryGroup" subtype="" id="a1860023-ae1c-402a-b3ce-eb14c96ec730" name="HistoryGroup" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="3b20ad2c-3a6b-46b7-b6af-431db1220e77">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="NXDstFftConfig" subtype="NXDstFFT" id="ba231903-9dd4-49ad-8f0b-3977ff6bb3ce" name="unused" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="f83c4596-1969-4737-8107-d1800c8da0af">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="NXDstFftProperties" subtype="NXDstFFT" id="a973f695-ad38-4df7-8daa-e107ab833dca" name="NXDstFftProperties" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="0f471327-9838-4908-ac48-52316240fa04">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="DataTraces" subtype="NXDstDataTrace" id="fb519bed-fa08-4d93-854b-26c31e3df765" name="Data Trace Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="dc205877-4a5e-4ca4-86b8-a31a6dc30a64" DN="Data Trace Settings">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="TestRun" id="e83f92f1-967c-4910-a540-019880d627bb" name="Test Run" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="f6f5b625-d376-403d-adb1-852915f9b3c0">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="MotorAndEncoder" id="776b83ce-8121-402d-858d-51c2438aa7fb" name="Motor and Encoder" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 15:19:05" trackingId="4222e7b1-1e11-4c4c-8c63-7ae60b6dcacc">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="Status" id="9d1f2e71-b8a4-4d15-b9f3-263e364979ea" name="Status Monitor" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="96437e3a-6964-49c8-80fb-4896c5ee065f">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="ConnectionInformationType" subtype="ConnectionInformationType" id="e3e15a7a-f8c8-401c-89ff-dbdb78f13abe" name="" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="cd3f702c-6940-498f-83e0-7e93068a09c0">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="SerialInformationName" subtype="SerialInformationName" id="7d122a10-550b-4c8a-801e-ba7b11c55f15" name="SerialInformationName" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 15:19:05" trackingId="1d888310-c802-4c20-834f-83d1c75140dd">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="Group" subtype="DampingControl" id="d9c7a750-cc0d-46c1-bf81-b32525c95655" name="Damping Control" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="faa3d8fd-f2f7-43b8-a63d-8feed1476a0e">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="DriveProperties" id="31549927-a374-4c1d-98dd-73799a070464" name="Drive Properties" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="afecca47-1e64-4bd0-bde1-8f30d7a558e4">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="SS3AutoTune" id="3594e27b-e5fe-4cf8-ad30-f676bedeb32c" name="Auto Tuning" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 15:19:05" trackingId="e8487038-275f-4f84-b55e-6c986a19e0f9">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="DriveNavigator" id="d05409cc-8322-4a28-b7e4-9c525a525a27" name="Setup and Tuning" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="c96756d6-1c9a-41cc-aa3d-af8b8a35346e">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="QuickParameterSetup" id="22ff2fa3-06d7-4055-ab29-1143ffdca8f2" name="Quick Parameter Setup" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="43ad18d6-85bc-4d97-8fa1-bf20b0cc8d5d">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Watch" subtype="" id="f2047f10-1394-4a18-93d1-3701696d973d" name="Watch" version="0" dateCreated="02/03/2026 14:02:26" trackingId="d5457020-1ff9-4d2e-8443-93eec8341d26">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="CommsSettings" subtype="" id="204a7a3b-2f0a-46fe-9690-dd8f7b8fa484" name="Communications Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="c4bbf92d-9644-43bb-a9aa-b944133dd799">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="Servo" subtype="NexECAT" id="6d9dd2f4-6967-4eef-9b65-59dbfa96056e" name="NexECAT1" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="55d2b5be-ecf3-4ef8-a023-cf68bb1137ac" SDName="Node2 : R88D-1SN01H-ECT (E005)" hash="1cc699cec38d153d026b947a8ba31f4b">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="Device" subtype="Drive_R88D-1SN-ECT_1_DOT_1x" id="3f42f64e-c737-4674-808c-debaaf979411" name="E005" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="49f18c42-aa47-4a25-bd4f-cd92b72ed05a" hash="410809256749ea2e857673aaa2b02dea">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="DriveConnectionType" subtype="DriveConnectionType" id="427a6912-11bf-4100-96fc-9158743c5433" name="" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="e906b2f3-d001-47f8-86d7-466a7623efb9" hash="a01e4133843e94bfb54bf4e791b0b342">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="TopologyEntityType" subtype="TopologySubtype" id="292783b7-ad4f-4991-b966-1d65228c96a3" name="" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="6c07e41a-a3de-4abf-99d6-342b7dfc8cbc" hash="1c81e3ec9e7dc92e4726c9a7e5a265a0">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="Parameters" id="b46a3f75-44c6-4fba-b4be-ae2fee136c1c" name="Parameters" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="9764a8ed-7cef-48db-bfb1-5dffe7ff00f4" DN="Parameters" hash="1615f1765c604d2235f602e9ac02f1d2">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="Parameters" subtype="ParametersSettings" id="35df7490-08a1-43a3-b33f-a19e744f7dfc" name="Parameters" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="931f08d1-e502-4613-9bd1-f88c2894279a">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="Parameters" subtype="UserSelectionListCollection" id="7f08674f-b1a1-46bd-9ad2-d9348d3d5fa6" name="Parameters" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="b8f13931-1329-402d-a87f-27d09bc6f197">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="Group" subtype="MultiDrive" id="b4605139-e7b8-42c7-88ba-2fb4c928b678" name="Drive Setting Table" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="ad6a0fb2-8f4e-444e-93c4-95fb14619ec2">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="Alarms" id="7a8a0c0c-e5b6-4c5d-bca1-6de31d29fe56" name="Troubleshooting" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="a72b2ff6-4aa6-4674-bf06-9f4bfe8740ed">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="DataTrace" subtype="NXDstFFT" id="6c4fcc8b-c20b-4f97-b143-a939a0b68334" name="FFT" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="b81f0bc8-742c-4717-a669-832289e78a85" DN="FFT">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="DataTraceConfig" subtype="NXDstFFT" id="003d5a80-bfb5-45f0-bc16-086c79d3491c" name="Config" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="d757a7da-4714-4424-9284-145ffd9fb35a">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceSet" subtype="" id="039def80-d9ae-41be-811f-be0f2d06b9ee" name="DataTraceSet" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="f8a7f0d6-cf02-464c-a57b-13369f4c5371">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceResults" subtype="Internal" id="9b0fb683-1058-4e34-8c3c-112bb93ebf12" name="DataTraceResults" version="0" dateCreated="02/03/2026 14:02:26" trackingId="8fb45aa8-508f-468d-bb2e-52e8313fb06b">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceResults" subtype="External" id="4469a758-6090-4977-958a-ff3f6a2e6d66" name="ExternalDataTraceResults" version="0" dateCreated="02/03/2026 14:02:26" trackingId="618f1993-8426-4b9f-bbe0-e92ee88b2a79">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="DataTraceEnvironment" subtype="" id="54192643-fa88-46a8-8325-b720205068a0" name="DataTraceEnvironment" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="4b488160-e6dd-49aa-9e5c-9c07f65a98b5">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="HistoryConfig" subtype="" id="77986cdc-6dd2-4151-8187-bdabc1826819" name="HistoryConfig" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="ec80376b-e275-47e1-84b8-359b9ae31b4d">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="HistoryGroup" subtype="" id="439ee014-0ae3-473e-9ec4-f68d46b2f686" name="HistoryGroup" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="555858ee-015e-4476-918e-753c0c15dbcb">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="NXDstFftConfig" subtype="NXDstFFT" id="1e322feb-ff77-4529-b27c-c8ae12a9dc01" name="unused" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="ec752b2d-e783-4924-bb87-749c02533c9d">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="NXDstFftProperties" subtype="NXDstFFT" id="7ede1b48-c748-499a-81c1-2747a5ed8c6c" name="NXDstFftProperties" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="a968fb61-0533-491c-b181-936c2f8446ef">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="DataTraces" subtype="NXDstDataTrace" id="b8d50842-8157-4729-ac90-f19853cd00a2" name="Data Trace Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="4435eb6c-4881-435f-8a34-128ed9258113" DN="Data Trace Settings">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="TestRun" id="404865ba-c45e-4467-abdf-31da94280cc1" name="Test Run" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="7f09965e-0f98-4500-a113-9f43a251cf8f">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="MotorAndEncoder" id="77f66d22-a669-4a40-9203-b1f278e449e5" name="Motor and Encoder" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="ed7fd0b6-17ec-4810-87ef-8aa1a2b644d3">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="Status" id="c1305366-49f3-44f8-b96b-dfd6884b80d9" name="Status Monitor" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="b03c3c52-ad1b-4c81-b5ee-d533b7d81a90">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="ConnectionInformationType" subtype="ConnectionInformationType" id="911fc5af-300e-4425-899c-d71e047b6bac" name="" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="848d69cb-85a8-4bfa-b4ad-e33d615b7e37">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="SerialInformationName" subtype="SerialInformationName" id="4cad7798-e03b-4197-8ed6-01980a231246" name="SerialInformationName" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="71d116c7-505e-47a5-8ce3-e79b30c56368">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="Group" subtype="DampingControl" id="ca5289f3-cb3d-4fc3-8283-3fff31caf465" name="Damping Control" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="d383dc65-34f1-43fc-8deb-53ddc7f031b9">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="DriveProperties" id="c8deab33-9519-480e-8918-bdbd683dc418" name="Drive Properties" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="b466f69f-c3c3-4db9-88ce-daf995cbe599">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="SS3AutoTune" id="71d76747-36cd-436c-95e5-5fe60d416b92" name="Auto Tuning" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="d20211a3-53da-419d-b317-2744235b9ff5">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="DriveNavigator" id="48e62c57-d842-4c2a-b50a-aa2a57ab9ada" name="Setup and Tuning" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="c5c6e9e1-24c5-4f3f-8fe3-2d57832a3a4d">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Group" subtype="QuickParameterSetup" id="7e301a3c-33ba-4a37-881f-64227ab7d450" name="Quick Parameter Setup" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="04081247-f260-4c30-b13a-582a673ffb5d">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Watch" subtype="" id="658ee161-45e9-4589-9957-f8fa0d42e2bc" name="Watch" version="0" dateCreated="02/03/2026 14:02:26" trackingId="8d654117-afc4-4ecf-8b1f-03b0f3b732c7">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="CommsSettings" subtype="" id="7bb0fa9a-c07a-41ce-865a-27f5d2cafe25" name="Communications Settings" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="158f88ca-9875-419e-ac8b-e7628ddfacf1">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="NexEcatConfiguration" subtype="SlaveWithNonvolatileParameterProxy" id="9bb683cd-cbd1-40ca-8d0b-b88bdacf38a7" name="N/A0" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="c96a19af-7899-4d23-a45e-225f02e9a0b6" DN="Node4 : GX-ILM08C (E006)" hash="0473ba79bacf4500cdfab0b61b7826e8">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="NexEcatConfiguration" subtype="SlaveNonvolatileParameterProxy" id="fd003c20-4432-4567-b20f-a8f2baaae456" name="Parameter" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:02:26" trackingId="de88f04a-71c9-40f1-b37a-f3e2ee327c16" DN="Parameter">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="NexPC21Configuration" subtype="PC21ConfigurationSubstance" id="bc3f89d5-7b25-4ae6-8ae3-1251565fec73" name="PC21ConfigurationSubstance" version="0" dateCreated="02/03/2026 13:34:57" dateLastModified="02/03/2026 14:10:16" trackingId="8bb91b8d-69af-4aec-9159-65469a651f18" SDName="CPU/Expansion Racks Configuration" hash="0eedc8f88a986dbe25b660b3ee84104f">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="NexPC21Configuration" subtype="PC21ParameterSettingsPrintDataProxy" id="c9ba5b6f-6e27-41d0-bc80-35f639d6a92c" name="Special Unit Settings" version="1" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="7b16709e-052a-4dbd-a670-2de7dbb4af18" hash="a94ff8eaf05fbdcc1de94d81abe140ed">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="TroubleShoot" subtype="" id="705c85a4-6547-4de9-8912-69e1e661cd03" name="Troubleshooting" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="d858b9ef-9d1c-4231-9a1a-200d7d489dc7">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="ConditionMonitor" subtype="" id="0b554781-d8e7-4c56-89fd-5f2814ee9efe" name="" version="1" dateCreated="02/03/2026 13:34:58" trackingId="737b3117-c58e-457f-bdba-1a0ff5dc9f4d">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="Simulation" subtype="MachineModelConfiguration" id="17d91a3e-5492-4828-9e7e-75c3bdb16aa6" name="MachineModelConfiguration" version="2" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="1eff3c87-aee3-4de1-90c3-b887f1469d7b" SDName="3D equipment model" hash="f080424628913e083a65821d920f9cca">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="UserProgramId" subtype="" id="4fdf0974-1917-4e8b-b937-c1fc0a31b032" name="UserProgramId" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="d4322337-892e-4705-bf74-4d7ba7825a9e" hash="cd98667981c48b5670ed5f9981a7b87f">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="SourceCompareId" subtype="Configuration" id="cfc45897-bc10-4764-9060-499f3362db66" name="Comparison ID for Configurations and Setup" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="68d68c2f-35e9-4859-88fb-577d6553eff5" SDName="Comparison ID for Configurations and Setup" hash="87c3db1f5fbebb45dacdb12021055dcd">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="NexPC21Configuration" subtype="PC21ConfigurationProxy" id="0769fd43-9b38-407e-a644-79bea097fbb0" name="CPU/Expansion Racks" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="edb7e72d-80f2-4211-8dbb-6d70d4e9b082" DN="CPU/Expansion Racks" SDName="CPU/Expansion Racks Configuration Setting" hash="931eb5b62acd568d92e660781730708e">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="NexPC21Configuration" subtype="CpuRackProxy" id="c55c2b4f-8608-4447-83d5-75e652503823" name="CPU Rack" version="1" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="6cca59ba-e9d0-43b2-94c9-c6bb37fb5031" DN="CPU Rack" hash="503a6362f12c92a99ff2af5cf1596d63">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="NexPC21Configuration" subtype="PSProxy" id="366f1406-8ea6-4187-9bdb-4233ee25aaeb" name="Power Supply" version="1" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="aa82110c-0c83-4cea-a04d-0ff6586e6897" DN="Power Supply : NJ-Px3001" hash="5fe87caef71b07bca3720537f6a906ad">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="NexPC21Configuration" subtype="CpuUnitProxy" id="0f96d94b-d504-4d01-ac43-8c81737a91c8" name="CPU" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="e4353b21-d995-4b20-bdab-87adc18fe72c" DN="CPU : NJ501-1320">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="NexPC21Configuration" subtype="UnitLabel" id="1efe7488-4561-4a2d-8ff0-4d3547c4338b" name="Units" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="fb3a36e6-8a08-41d7-8356-055390928683" DN="Units">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="IOMap" subtype="" id="3565dfbd-2dc6-47b5-8cb6-9609eccfa522" name="I/O Map" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="7248263a-c118-47bd-ba62-cc810ff52f3d" DN="I/O Map" hash="d41d8cd98f00b204e9800998ecf8427e">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="NexControllerSetup" subtype="" id="c2cf50cd-5a5a-4331-88cf-b133dc7c8007" name="Controller Setup" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="86b2c36b-7632-4f8e-8675-168c13a3f507" DN="Controller Setup">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="NexControllerSetupActionSetting" subtype="" id="08739326-ed61-4596-9942-d8225d33895c" name="Operation Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="2e4aeba4-6c15-4c55-9e2e-ab169be4ace3" DN="Operation Settings" hash="5521530cef3e4286a6706f6407348490">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+              <Entity type="NexControllerSetupEipSetting" subtype="" id="b76a77ab-bbaa-48de-a003-f0a39645c8e1" name="Built-in EtherNet/IP Port Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="be6d36d7-d4d6-4ccd-997c-a3c8a816b426" DN="Built-in EtherNet/IP Port Settings" hash="a23d7bd5e4c133489cb19f6754e0f643">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="MotionSettingEntity" subtype="" id="3256805c-915d-4415-b2c4-79726ab39485" name="Motion Control Setup" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="a7f4d869-dc5b-4da5-9223-34f9baef669f" DN="Motion Control Setup">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="AxesRootEntity" subtype="" id="18f2dc9d-d56d-4dd0-94c6-ccb24e420dae" name="Axis Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="59312298-58fd-4c86-9465-ce3ad08f567d" DN="Axis Settings">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="AxesMonitorTableEntity" subtype="" id="e2e78b24-6329-47cf-9eeb-dabc16f7ddb0" name="Axis Monitor Table" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="3339dab3-db2c-40d9-88e8-de4b15c47c6b">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="AxesSettingTableEntity" subtype="" id="0de91e2a-1fc2-4cd2-b8c2-ea381e2ae101" name="Axis Setting Table" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="42415639-212f-4b19-a631-706790d064d2">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="AxisSettingEntity" subtype="" id="9e7b5511-3bc0-45f2-9f90-f572529dd018" name="Master" version="0" dateCreated="02/03/2026 14:04:18" dateLastModified="02/03/2026 14:10:16" trackingId="3a0a7742-c74d-4ffc-8742-c89e4edbf0ab" DN="Master (0)" hash="b2ea5e233711407ed6c67b725cfaca3c">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="AxesGroupsRootEntity" subtype="" id="3547d7e7-0965-467f-8d27-05f591451016" name="Axes Group Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="5d27af1d-8d57-4f66-84a0-cad240f857ed" DN="Axes Group Settings">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="AxesTestEntity" subtype="" id="ba36ec21-7a51-4ba4-8caa-a26b6abd16fa" name="AxesTestEntity" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="6b958aab-586d-4f49-94ec-9b96ac14f532">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="CamEditor" subtype="" id="1a232add-ae5f-42fe-91e8-fd778686d70a" name="Cam Data Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="e832102f-c410-4c91-8326-789a87555595" DN="Cam Data Settings">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="EventTable" subtype="" id="830a2bc6-3874-42e8-9f70-8659d38cdc42" name="Event Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="636c0e8b-c948-4b13-ae4c-b63fc64db534" DN="Event Settings" hash="ccb6675196f4f3a316d157f92e4aff87">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="TaskConfiguration" subtype="" id="5ebc398e-a5f3-4170-a2f9-d7fb083958ed" name="Task Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="c45fd91a-6806-4bb6-bae8-0a288f2bee9c" DN="Task Settings">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="DataTraces" subtype="Nex" id="cae0ff1c-dfd4-47d9-ae5a-da12fcfdd327" name="Data Trace Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="4831b615-5ca3-4c09-a77a-a91203379763" DN="Data Trace Settings">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HostConnections" subtype="" id="fcd850bd-6e0d-4070-b34a-7b54caffdd67" name="Host Connection Settings0" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="8d234cf1-5431-416b-81f3-cdc2678f7ffd" DN="Host Connection Settings">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="DbConnection" subtype="" id="f785e547-edd6-4059-bc1e-2dba98f7b04d" name="DB Connection0" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="375d1f92-7d37-4707-8b36-f9a1389d347c" DN="DB Connection">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="DbServiceSetting" subtype="" id="937a8fa5-8eaa-4dbd-8501-692371f64a8f" name="DB Connection Service Settings" version="1" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="a2e35e24-9c46-4321-b98f-c109af255004" DN="DB Connection Service Settings" hash="91d910dc78d7228e7a94218416b95c4e">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="DbServiceOnlineSetting" subtype="" id="f0413cf1-2be5-4e8d-9b47-30445306d033" name="Online Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="1b3aa1c0-18d4-4fb3-b2ec-b8cd987d11e4">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="DbServiceMonitor" subtype="" id="d1107f7f-80cf-4458-9fc1-9d64f7438a64" name="DB Connection Service Monitor" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="55c8c9ae-cce3-479d-851b-009ac53c019c">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                  <Entity type="DbConnectionSettingRoot" subtype="" id="66b2388a-8b4b-4c12-a859-59b3f82a3fe3" name="DB Connection Settings" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="ee33be14-4ad2-4679-98d2-ee0e283c9938" DN="DB Connection Settings">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="DbConnectionMonitor" subtype="" id="bf2cf637-a499-44cf-994d-fc12ee4f1be7" name="Connection Monitor Table" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="88746305-eeae-401c-9152-1591c1c3c01e">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="Group" subtype="IecPous" id="a1101a51-b504-4d04-9651-6cc1695012ad" name="POUs" version="0" dateCreated="02/03/2026 13:34:58" trackingId="2d0a1076-7e57-4e3e-a28f-f2736fccc077" DN="POUs">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="Group" subtype="IecPrograms" id="0ef9c77c-1420-40a3-a67d-7f89ea5b6c98" name="Programs" version="0" dateCreated="02/03/2026 13:34:58" trackingId="6bd2abc3-8512-4fcc-b832-457141505d5e" DN="Programs">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="Program" subtype="MultipartLadder" id="5afb5991-297a-4bb6-8142-1714929ad230" name="Program0" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" author="abdel" trackingId="953061f5-c1fb-4ad3-9b42-49408ff9f2e8" DN="Program0">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="DebugProgramSetting" subtype="" id="443b121f-6c51-4aa6-a727-03cfb2255ea6" name="DebugProgramSetting0.00" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="bbd78479-ba0f-4d86-8df1-2a0337cda3b4" hash="1ba7c2b4868fa6051083bbf3011b231b">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                      <Entity type="Variables" subtype="Ladder" id="32f210c5-3d66-4f2f-8909-223a8743faf5" name="Variables" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 15:19:05" trackingId="849a2b4f-e741-498b-83a6-511e278c67fd" hash="c3fa191b1f8b448a6aec6122c7860c01">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="SourceHolder" subtype="" id="a69f276f-d84d-4ef5-9107-a530aab69300" name="Source" version="0" dateCreated="02/03/2026 13:34:58" trackingId="dd476cd4-c9d9-4f32-9619-d096c3f60f8c">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                      <Entity type="PouBody" subtype="Ladder" id="8cf482ea-c9ae-4fbf-b7ad-f0276933ce48" name="Section0" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 15:19:05" trackingId="012c2eb3-b7ac-4150-943c-13413ce37daf" DN="Section0" hash="e12f4ceece62853077a79f21f8cf45c4">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="SourceHolder" subtype="" id="52f07158-f8c1-4757-944d-3959ab8fe6fd" name="Source" version="0" dateCreated="02/03/2026 13:34:58" trackingId="0c3b46be-330e-4459-8290-5120ef3ee4f0">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                          <Entity type="PouBodySourceHolder" subtype="" id="2ee4ff6c-5cf6-488d-bdb2-9553d764c858" name="PouBodySourceHolder" version="0" dateCreated="02/03/2026 13:34:58" trackingId="1ac094a1-63fc-4dad-8a37-b5ba582cb9ec">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="Group" subtype="IecFunctions" id="e86dd2fb-8ef0-42d6-a9d8-904fae60eaca" name="Functions" version="0" dateCreated="02/03/2026 13:34:58" trackingId="4eacf487-b438-4973-ae3a-2de359deb12f" DN="Functions">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+              <Entity type="Group" subtype="IecFunctionBlocks" id="cd23d814-a6ab-45b5-b098-239fb7cfefb8" name="Function Blocks" version="0" dateCreated="02/03/2026 13:34:58" trackingId="73349a1e-2fa4-4f51-b8ae-02978c4773b5" DN="Function Blocks">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="Group" subtype="IecData" id="887b8964-8d5a-4f16-a607-82250ea5b6ce" name="Data" version="0" dateCreated="02/03/2026 13:34:58" trackingId="04161ab4-6d3c-4cda-929c-5b2e6a9ff380" DN="Data">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="DataType" subtype="" id="e011f5ec-8495-4c47-beda-99cb35a75c14" name="Data Types" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="e37c1e34-d07a-45aa-a0f0-2a12a3d67720" DN="Data Types" hash="f27bb25c86ebad40d29aad6ca8399fd9">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="SourceHolder" subtype="" id="0d95a20c-17f9-4fa0-88d8-1eda96676ca7" name="Source" version="0" dateCreated="02/03/2026 13:34:58" trackingId="4b6a84d9-dbfd-4f1b-b98e-02ba9b24edee">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="ControllerNamespaces" subtype="" id="f03676bc-1a5a-4826-a890-221ec55b3516" name="" version="0" dateCreated="02/03/2026 13:34:58" trackingId="8e1cc21f-2b44-4857-bf71-457fbce64302">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+              <Entity type="Variables" subtype="Global" id="cd862426-fc64-4b6b-9221-e02db4b04df0" name="Global Variables" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="c3ab779c-5318-41f4-8b8f-ab693c9aaf0e" DN="Global Variables" hash="aa2898dbd2eda0793edd73ebf4f4200e">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="SourceHolder" subtype="" id="51e68e1a-8179-46d5-bb75-a775425de9d5" name="Source" version="0" dateCreated="02/03/2026 13:34:58" trackingId="3ab6e869-03d0-41c7-adec-c3cf56ff2843">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="Group" subtype="NexIecTasks" id="861308b2-44d5-4508-bea5-dc58877a9fe6" name="Tasks" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="8336fc8b-94c7-442b-af5e-afe12b3f08f1" DN="Tasks">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="NexTask" subtype="Base" id="656755bc-2b18-486e-bc0b-8cf6468a11ad" name="PrimaryTask" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 14:10:16" trackingId="d50676ca-de61-47ee-a0dd-622ed8e210ea" DN="PrimaryTask" hash="6e59220f4cd348e295290a26668d0093">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="NexAssociatedProgram" subtype="MultipartLadder" id="c7aa64e1-9687-47f9-a8a3-1ff4144711c2" name="Program0" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="8e97f81c-e2bf-4a40-9360-5b0b3b68e300" DN="Program0" hash="74cbddac800869c7d186f6f11e20009a">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="ReferredLibraries" subtype="Nex" id="9242ba9e-e2fb-464b-9c07-bfcc1224a760" name="Library" version="0" dateCreated="02/03/2026 13:34:58" dateLastModified="02/03/2026 13:34:58" trackingId="d64b472f-6a0a-499f-a6b9-35f3e1950a50" hash="8c0e01c93ead0881eb9124efe39ec61b">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="EipList" subtype="" id="49d1794c-d6e6-435a-908f-17fe6a1b863c" name="EtherNet/IP Connection Settings0" version="0" dateCreated="02/03/2026 13:41:01" dateLastModified="02/03/2026 14:10:16" trackingId="a63a3236-8a88-4432-949c-e5aa6253391e" SDName="EtherNet/IP Connection Settings">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="EipConnectionSetting" subtype="" id="d6b2a09a-3682-4f36-a13b-c69ed1ca266d" name="0" version="0" dateCreated="02/03/2026 13:41:04" dateLastModified="02/03/2026 14:10:16" trackingId="093f4827-d391-41b4-9e4d-8bd2ecab42d5" SDName="Built-in EtherNet/IP Port Settings Connection Settings" hash="de03601bfb50aa9ddb48a45e7f29fdd3">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+        </ChildEntities>
+      </Entity>
+      <Entity type="SafetyProject" subtype="" id="727423e9-621a-4605-981e-79f96219aa6e" name="SafetyProject0" version="0" dateCreated="02/03/2026 14:02:26" dateLastModified="02/03/2026 14:10:16" trackingId="e29c0954-a755-4e28-bbfd-4dac82317867" hash="73f631282f15aa42d3d8cfb531cd111a">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+      <Entity type="Device" subtype="NA" id="4196e52a-b6d0-4574-b33e-1b6bdb795361" name="HMI_NA5_0" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="860f3a17-0b75-4e8a-90c8-f80402e87e15" DN="HMI_NA5_0" hash="0d52d40253cf96924ff40f33b4476ed4" DHS="60aaa9b21055335f6d587d1b3d0066c9" TH="28f1cbb44b507d92eefafd612974b978">
+        <AccessInfos />
+        <ChildEntities>
+          <Entity type="Watch" subtype="" id="91a9e927-17a9-4570-a5e3-10ed1bfd59e7" name="Watch" version="0" dateCreated="02/03/2026 14:46:45" trackingId="dabd661f-fd81-464a-a0ec-516d99e06ec9">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="CommsSettings" subtype="" id="3453acc7-0589-4060-93bb-68cb283d8f02" name="Communications Settings" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="6a0d001e-9cbe-4a00-8ede-88887bd4df12" hash="b6efae2fa03434480f132ce78cd9434f">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="DeviceReferences" subtype="" id="492e824a-7968-417d-a3a0-7dd350ec94a8" name="Device References" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="c5f683a3-ab11-44f3-bae4-cb1bd97be15a" DN="Device References">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="InternalDeviceReferences" subtype="" id="c044c7db-1b5b-4a2c-a358-32a8b2e0113b" name="Internal Devices" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="4f9537d8-2685-4b71-971b-81273aa9c5e5" DN="Internal Devices">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="DeviceReference" subtype="InternalDevice" id="09f91247-4ec5-46f5-b2cc-75355fed0a55" name="new_Controller_0" version="0" dateCreated="02/03/2026 14:46:46" dateLastModified="02/03/2026 15:19:05" trackingId="0d99b726-fd21-4385-8b40-82978dffb215" DN="new_Controller_0" hash="d26e6c82c2611921082b100899c9399d">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="DataType" subtype="" id="66fdb2df-1bb0-4e1a-8a3e-a209507e79a3" name="Data Types0" version="0" dateCreated="02/03/2026 14:46:47" dateLastModified="02/03/2026 14:46:47" trackingId="41991732-48e8-4751-a452-133a03b38a03">
+                        <AccessInfos />
+                        <ChildEntities>
+                          <Entity type="SourceHolder" subtype="" id="6c70823d-4ffd-4557-8e96-41d27e2d5978" name="Source" version="0" dateCreated="02/03/2026 14:46:47" dateLastModified="02/03/2026 14:46:47" trackingId="47e4373c-d4df-43d6-b8e3-49bab8c9f1c9">
+                            <AccessInfos />
+                            <ChildEntities />
+                          </Entity>
+                        </ChildEntities>
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="IOMap" subtype="" id="c64f703c-47c1-4993-b643-93109a85b183" name="Variable Mapping" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="73d1d323-1faf-4b09-9439-bb92208045bb" DN="Variable Mapping">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiPagesGroup" subtype="MainPagesGroup" id="605266ab-f8bb-41f9-aefd-1c2cb0be2d92" name="Pages" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="d7bd71d7-3855-464c-aab9-bf30b83314cc" DN="Pages">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="HmiPage" subtype="GraphicalPage" id="3423e268-9517-41eb-8862-8b7f1f3419aa" name="Page0" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="d5b50488-5a5c-453e-9950-44290235a2b0" hash="8c49746eacd0106cb16ba90f70fce4be">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="HmiPage" subtype="VisualBasicPage" id="27e37ab8-511a-44fd-bcc1-7f0bfae518c2" name="Page.vb" version="0" dateCreated="02/03/2026 14:46:46" dateLastModified="02/03/2026 14:46:46" trackingId="2be55604-fb07-4f1d-b630-56e201c62cb9">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="HmiAlarms" subtype="" id="943c97c2-bad2-4112-a630-a8cdec8f6c93" name="User Alarms" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="ba7702c5-219c-466a-9b15-a89d7306d9e1" DN="User Alarms">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="AlarmGroup" subtype="SubAlarmGroup" id="735cf62b-e3d3-4ce9-a310-cb9342cbada9" name="Group0" version="0" dateCreated="02/03/2026 14:46:46" dateLastModified="02/03/2026 15:19:05" trackingId="a2f0110e-31e5-443c-975f-f874db884773" DN="Group0" hash="7defbeb0b8f0625049da24bcc0980d17">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="ProjectSettings" subtype="" id="f6f02713-4dab-4de2-ac81-201312beccfb" name="HMI Settings" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="a5a8bc8c-6d0d-4d6d-be00-b585ccfa0053" DN="HMI Settings" hash="dd22911344eb180a8506bf5b53265420">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiControllerEvents" subtype="" id="cfea3c1e-4715-44a9-8373-33490adb297d" name="Controller Events" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="ac9e7be9-1217-4e8b-a5b7-247896dca4f5" DN="Controller Events">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="HmiControllerUserEvents" subtype="" id="ba344384-d2a6-4166-8b89-b82e998dc1bd" name="User Events" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="22a0c119-c79e-48e7-8d48-e6b6ec827a86" DN="User Events">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="HmiDataLogging" subtype="" id="27c187c2-3ede-4d66-8014-d21e776441d8" name="Data Logging" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="98517f60-3807-4c42-a4da-91d1100d327f" DN="Data Logging">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="SecuritySettings" subtype="" id="01fefa14-9239-4c0e-9d8d-8b5c1027a332" name="Security Settings" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="e456ecd1-7c22-415a-b610-abe6f5a1ac81" DN="Security Settings" hash="8df07cf6d97c5b6df0a11d21d0560597">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiTroubleShooter" subtype="" id="af097398-48ec-412c-8580-0779fa3843ed" name="Troubleshooter" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="e36b9014-1753-4f91-8fd6-9c2ac848e2cc" DN="Troubleshooter" hash="06301be303518c61ba87d9cd2cf03d8a">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiGraphDataGroups" subtype="" id="b4714428-92f2-4847-8b49-41b3de641223" name="Data Groups" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="e822d2f7-a398-4dbe-a118-17a6c2e5809f" DN="Data Groups">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="Multilanguage" subtype="" id="7a67eb01-2580-4f8a-8ce3-9d86d6a71860" name="Language Settings" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="a4dd04d4-f9a1-48f1-ba9f-1be37cffc718" DN="Language Settings" hash="ad1fb1fba378021cbe56bb1bf0df73a1">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiRecipesGroup" subtype="" id="ad7674ec-af0a-467c-993b-3925d9865c45" name="Recipes" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="3ac604a1-fa03-4965-bc01-2cc3d903dcec" DN="Recipes">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiKeypadsGroup" subtype="MainPagesGroup" id="7e946131-bd97-401e-9c1e-d2d22eabe5f8" name="Custom Keypads" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="4aab6144-0e8d-401d-9559-26a8aca6dd34" DN="Custom Keypads">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiOperationLog" subtype="" id="98d2cb5c-dc59-463c-bf52-b16b2be5454b" name="Operation Log Settings" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="0c112e8f-6fd3-4d15-ad46-6c8f791d4bf4">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiDataGroup" subtype="HmiDataGroupSubType" id="95d75cca-b519-4720-8da4-a449a4dd7e91" name="Data" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="8b14d191-cfc3-409c-bda6-9201778c2ee7" DN="Data">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="DataType" subtype="" id="c2cdaaf5-9912-4eea-9fe4-0cab225ce676" name="Data Types" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="a27ca966-fa80-48e9-b819-29fdc8211ffe" DN="Data Types" hash="7f0078a642f0e46b9d5fd4ae882d8389">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="SourceHolder" subtype="" id="06b54d4b-c377-4a44-8c3b-0d065ae11c44" name="Source" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="26e5fa6a-ff99-4144-b395-768dbc6b86ab">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="Variables" subtype="MemoryVariables" id="e0e4db86-8761-4005-b43d-15bd3994c285" name="Global Variables" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="0e7608a9-d716-4f70-ad9a-1a37c078d458" DN="Global Variables" hash="38ac7019a77611910fcc236ed14340e1">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+              <Entity type="ResourceUsageType" subtype="ResourceUsageSubtype" id="6122326c-19cc-49fc-bd6c-605f3c417301" name="Resource usage" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="a9897314-c665-4445-aba5-d812a8384c19">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="GlobalEvents" subtype="" id="5cc15328-9a42-46f6-bd4f-263f669ee8aa" name="Global Events" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="803d2a21-f501-4ab3-acf2-881d3fd9a67c" DN="Global Events">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="GlobalSubroutinesGroupEntity" subtype="GlobalSubroutinesGroupEntitySubtype" id="dab8ab50-4aa3-4950-9a6a-58663e1ac2fa" name="Global Subroutines" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="4f2681a7-bf27-4756-b30c-3ae1d2bbb03a" DN="Global Subroutines">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="GlobalSubroutinesEntity" subtype="GlobalSubroutinesSubtype" id="6481ff69-d1d8-4ab4-b588-525f0004117c" name="SubroutineGroup0" version="0" dateCreated="02/03/2026 14:46:46" dateLastModified="02/03/2026 15:19:05" trackingId="2ffe8792-46f1-4e3e-9ea5-30f2211f0346" DN="SubroutineGroup0" hash="008eb5c068ad3e647ba29d7b90fe7d57">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="ResourceGroup" subtype="" id="08244570-bdc2-4d46-a988-c5f14c34ccfa" name="Resources" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 15:19:05" trackingId="0743e99b-6bbb-4559-83f5-1e93ac1576a5" DN="Resources">
+            <AccessInfos />
+            <ChildEntities>
+              <Entity type="LocalisationResources" subtype="" id="da2a0b6c-83dc-4b46-b54c-9ff80975ac15" name="Root" version="0" dateCreated="02/03/2026 14:46:47" dateLastModified="02/03/2026 15:19:05" trackingId="e7d4acef-e25f-4e2c-9ad9-0a222b3a5cc3" DN="Root" hash="44008f41857afc1c45626963bafc3ac5">
+                <AccessInfos />
+                <ChildEntities />
+              </Entity>
+            </ChildEntities>
+          </Entity>
+          <Entity type="ImportedIagsEntityType" subtype="ImportedIagsEntitySubtype" id="b121d34d-5b34-4c5b-acf5-5d48271b5bd4" name="Imported IAGs" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="84340a6a-2732-4618-87c4-fbda59f67b21" DN="Imported IAGs">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="PageImageOutPutType" subtype="PageImageOutPutSubtype" id="98931a08-a6a2-4d29-96d2-bf39201e54b8" name="Image File Output" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="c7ed3230-b079-40af-86a6-94bc48118f29">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+          <Entity type="HmiScaleTransformations" subtype="" id="1d629bf0-7618-45ae-84da-96d20d02355b" name="Scale Transformations" version="0" dateCreated="02/03/2026 14:46:45" dateLastModified="02/03/2026 14:46:45" trackingId="7109ee95-704c-4220-b0e2-0bb624729a6d" DN="Scale Transformations">
+            <AccessInfos />
+            <ChildEntities />
+          </Entity>
+        </ChildEntities>
+      </Entity>
+      <Entity type="VisibleIagCollectionsEntityType" subtype="VisibleIagCollectionsEntitySubType" id="1ddda193-17c7-4cc4-baad-ecf41ba3d6ff" name="" version="0" dateCreated="02/03/2026 14:46:47" dateLastModified="02/03/2026 15:19:05" trackingId="ca6e70d8-e5dc-4443-8142-4cd0272c81b5" SDName="IAG Collection Settings" hash="0aa88fe03c2ecac338c0bd277d6a954f">
+        <AccessInfos />
+        <ChildEntities />
+      </Entity>
+    </ChildEntities>
+  </Entity>
+</sysmac>

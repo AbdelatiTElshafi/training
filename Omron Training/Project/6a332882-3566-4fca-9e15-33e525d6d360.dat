@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module VenderID="1" ProductCode="10553344" Revision="16777216" IONodeID="9b08676c-3535-4c06-87a0-b632e098102d" DeviceName="N2" SerialNo="0" IsEnabled="1">
+  <IOPort IOPortID="7c9444a5-7e78-4574-9791-8aec2d05a22b" Index="28672" SubIndex="1" />
+  <IOPort IOPortID="6fcfc212-a3af-4149-9529-355fcb6f492e" Index="28673" SubIndex="1" />
+  <IOPort IOPortID="61ab61f2-00f5-4c81-92e3-a95b2c89e2ab" Index="28672" SubIndex="3" />
+  <IOPort IOPortID="12dfab09-15a9-460a-a5b2-14216b50b94f" Index="28672" SubIndex="2" />
+  <IOAllocation Index="5632">
+    <IOEntry>
+      <IOPortReference IOPortID="7c9444a5-7e78-4574-9791-8aec2d05a22b" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="6fcfc212-a3af-4149-9529-355fcb6f492e" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="61ab61f2-00f5-4c81-92e3-a95b2c89e2ab" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="12dfab09-15a9-460a-a5b2-14216b50b94f" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="41364036-b319-4f4a-a4e4-322901d084ea" Index="28674" SubIndex="1" />
+  <IOPort IOPortID="e1d4014b-2a56-4e93-bdc1-3769acb9d649" Index="28674" SubIndex="2" />
+  <IOAllocation Index="5633">
+    <IOEntry>
+      <IOPortReference IOPortID="41364036-b319-4f4a-a4e4-322901d084ea" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="e1d4014b-2a56-4e93-bdc1-3769acb9d649" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="989833c7-1c58-4b7f-91a9-dce5d2ba69de" Index="24576" SubIndex="1" />
+  <IOPort IOPortID="9518306b-7031-42b5-b095-f32a7f2351b3" Index="24577" SubIndex="1" />
+  <IOPort IOPortID="69e947e0-3487-4c51-9181-ab543a80bf64" Index="24576" SubIndex="3" />
+  <IOPort IOPortID="67de08c7-587f-479f-b6fb-90ceaabeb36f" Index="24576" SubIndex="2" />
+  <IOAllocation Index="6656">
+    <IOEntry>
+      <IOPortReference IOPortID="989833c7-1c58-4b7f-91a9-dce5d2ba69de" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="9518306b-7031-42b5-b095-f32a7f2351b3" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="69e947e0-3487-4c51-9181-ab543a80bf64" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="67de08c7-587f-479f-b6fb-90ceaabeb36f" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="9faa8c90-035e-4bc7-9a3d-21de51a19572" Index="24578" SubIndex="1">
+    <SubIOPort IOPortID="2a7a203e-15de-494d-8d44-0a74777be685" />
+    <SubIOPort IOPortID="2dc77480-1a15-4c05-bf74-6f4a371ba2d8" />
+    <SubIOPort IOPortID="9f80e410-4327-47f0-9acd-3bacf978004f" />
+    <SubIOPort IOPortID="1eaa9760-60c5-4fa9-a846-79ffdeee5fad" />
+    <SubIOPort IOPortID="63516047-33c8-4f4e-a2f1-483d2a777b62" />
+    <SubIOPort IOPortID="f71a8fca-392e-4db2-b6c0-0357397835ab" />
+    <SubIOPort IOPortID="faf10af0-cf8d-4c3b-a7ab-5f2ae2422bc1" />
+    <SubIOPort IOPortID="50e837f6-7bf0-40e9-bca6-ce661b502e9b" />
+    <SubIOPort IOPortID="d87911c5-56e5-4768-89ad-eb74b03b3d08" />
+    <SubIOPort IOPortID="1cd06c17-7045-4131-85d2-5c57e7890940" />
+    <SubIOPort IOPortID="b29cdf8f-250f-4b96-ac63-2d5f27db491d" />
+    <SubIOPort IOPortID="0e513507-a9d3-402e-8cfb-388b1efcb7b9" />
+  </IOPort>
+  <IOPort IOPortID="67160714-b51a-4982-84b1-6c547d34c2c2" Index="24578" SubIndex="2">
+    <SubIOPort IOPortID="1ca430cb-fdd8-4413-8c98-13fbb8881092" />
+    <SubIOPort IOPortID="8ac91215-1925-45b3-839d-5cf5086f0d5a" />
+    <SubIOPort IOPortID="b0d89826-c5dd-454e-8371-27c4fe15d290" />
+    <SubIOPort IOPortID="2ac17a88-f44a-4246-94e5-ec6c6c577ccf" />
+    <SubIOPort IOPortID="0d064c24-56ca-46d9-9f6f-88d781f81500" />
+    <SubIOPort IOPortID="1d4b9013-1dfa-438d-a902-4fd88241d219" />
+    <SubIOPort IOPortID="268fac5d-60ac-4cdb-be18-de00c01da773" />
+    <SubIOPort IOPortID="47342f03-b2bb-458a-bbd1-06c0347b5a69" />
+  </IOPort>
+  <IOAllocation Index="6657">
+    <IOEntry>
+      <IOPortReference IOPortID="9faa8c90-035e-4bc7-9a3d-21de51a19572" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="67160714-b51a-4982-84b1-6c547d34c2c2" />
+    </IOEntry>
+  </IOAllocation>
+</Module>

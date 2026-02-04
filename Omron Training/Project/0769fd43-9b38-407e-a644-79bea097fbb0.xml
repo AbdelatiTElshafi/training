@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PC21ConfigurationDataProxy>
+  <Header>
+    <Name>Omron.Cxap.Modules.NexPC21Configuration.EntityDataProxy.PC21ConfigurationProxy</Name>
+    <CreateDateTime>Tue, 03 Feb 2026 14:10:16 GMT</CreateDateTime>
+    <Version>1.00</Version>
+  </Header>
+  <Data>
+    <EntityContextId>0769fd43-9b38-407e-a644-79bea097fbb0</EntityContextId>
+    <TrackingId>edb7e72d-80f2-4211-8dbb-6d70d4e9b082</TrackingId>
+    <SubstanceEntityId>bc3f89d5-7b25-4ae6-8ae3-1251565fec73</SubstanceEntityId>
+    <SubstanceTrackingId>8bb91b8d-69af-4aec-9159-65469a651f18</SubstanceTrackingId>
+  </Data>
+  <ClassInfo>
+    <Type>NexPC21Configuration</Type>
+    <SubType>PC21ConfigurationProxy</SubType>
+  </ClassInfo>
+</PC21ConfigurationDataProxy>

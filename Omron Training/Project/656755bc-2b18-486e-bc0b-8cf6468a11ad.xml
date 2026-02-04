@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <GeneralSettingsData TaskExecutionCondition="1000" ExecutionPriority="4" CycleTimeOverDetection="Warning" TimeOutValue="5000" VariableAccessTimeRatio="3">
+    <ExecutionConditionVariable VariableName="" Condition="" Constant="" />
+    <ExecutionConditionCJUnit ExternalInputUnit="">
+      <ExecutionConditionInterruptionUnit UnitNumber="" InputContact="" EdgeDetection="" />
+      <ExecutionConditionSiouCpuUnit CJUnitTaskNo="" />
+    </ExecutionConditionCJUnit>
+  </GeneralSettingsData>
+  <Programs>
+    <AssociatedProgramData ProgramName="Program0" InstanceName="Program0" IniFileTrackingId="953061f5c1fb4ad39b4249408ff9f2e8" StartupSetting="TRUE" SequenceNumber="1" IsDebugProgram="false" />
+  </Programs>
+  <RefreshUnitIds>
+    <RefreshUnitId RefreshUnitId="09e0b261-773b-4816-9c12-dc06616fd757" />
+    <RefreshUnitId RefreshUnitId="d3faff48-fb3b-4b6c-b2d2-ff7388fca83a" />
+    <RefreshUnitId RefreshUnitId="8bbfc9ec-5229-45f7-b162-133c61230f43" />
+    <RefreshUnitId RefreshUnitId="167fb486-94b1-4813-82a7-9d7c6d068026" />
+  </RefreshUnitIds>
+  <TaskInterfaceVariables version="1" />
+</data>

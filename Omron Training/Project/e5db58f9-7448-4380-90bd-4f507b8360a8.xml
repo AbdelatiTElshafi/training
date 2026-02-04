@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EtherCATCoupler VenderID="1" ProductCode="6357507" Revision="17104896" IONodeID="09e0b261-773b-4816-9c12-dc06616fd757" WaitTimeForAddition="3" CheckSerialNo="0">
+  <Parameter Index="16394" SubIndex="1" Value="0" />
+  <Parameter Index="16397" SubIndex="1" Value="1" />
+  <Parameter Index="20480" SubIndex="1" Value="1" />
+  <Parameter Index="20481" SubIndex="1" Value="0" />
+  <IOPort IOPortID="110908ee-8359-4979-805f-1cc109f2af3d" Index="8195" SubIndex="3" />
+  <IOPort IOPortID="d0fb3c75-3ceb-448a-83af-6df9d40a01b6" Index="8197" SubIndex="3" />
+  <IOAllocation Index="7160">
+    <IOEntry>
+      <IOPortReference IOPortID="110908ee-8359-4979-805f-1cc109f2af3d" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="d0fb3c75-3ceb-448a-83af-6df9d40a01b6" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="ab8e0ca1-0300-43a9-8764-acaac6fe61a9" Index="8193" SubIndex="1">
+    <SubIOPort IOPortID="296996b3-798a-43fd-99b9-8f2c7359a8a2" />
+    <SubIOPort IOPortID="4c644024-48b2-4995-85d5-359bd77e0bf7" />
+    <SubIOPort IOPortID="b83bacc7-4888-4559-911b-aaebdc44030d" />
+    <SubIOPort IOPortID="dabe583f-043e-447c-a7c8-25d4d90fd583" />
+  </IOPort>
+  <IOAllocation Index="7167">
+    <IOEntry>
+      <IOPortReference IOPortID="ab8e0ca1-0300-43a9-8764-acaac6fe61a9" />
+    </IOEntry>
+  </IOAllocation>
+</EtherCATCoupler>

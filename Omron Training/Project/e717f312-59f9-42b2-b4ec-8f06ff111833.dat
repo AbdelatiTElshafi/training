@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module VenderID="1" ProductCode="10683392" Revision="16777216" IONodeID="f5eeedb3-f441-4de9-ad03-2571ac49d923" DeviceName="N3" SerialNo="0" IsEnabled="1">
+  <IOPort IOPortID="13cb2978-877a-4c5e-929b-bef5d91777d1" Index="28672" SubIndex="1" />
+  <IOPort IOPortID="a4620c5d-269b-41ae-abfe-635d9dc693c9" Index="28673" SubIndex="1" />
+  <IOPort IOPortID="cf98f018-5297-4ff2-85a4-7c338aad1488" Index="28672" SubIndex="3" />
+  <IOPort IOPortID="31c99460-160b-4d05-9ccf-9bca5a3e3934" Index="28672" SubIndex="2" />
+  <IOAllocation Index="5632">
+    <IOEntry>
+      <IOPortReference IOPortID="13cb2978-877a-4c5e-929b-bef5d91777d1" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="a4620c5d-269b-41ae-abfe-635d9dc693c9" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="cf98f018-5297-4ff2-85a4-7c338aad1488" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="31c99460-160b-4d05-9ccf-9bca5a3e3934" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="04a0a86f-1334-408c-958f-46cc235912a4" Index="28674" SubIndex="1" />
+  <IOPort IOPortID="793641c9-ef9a-4237-b9dd-972cd5468cc0" Index="28674" SubIndex="2" />
+  <IOAllocation Index="5633">
+    <IOEntry>
+      <IOPortReference IOPortID="04a0a86f-1334-408c-958f-46cc235912a4" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="793641c9-ef9a-4237-b9dd-972cd5468cc0" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="87632876-2850-4bee-b2fa-3ac849f96e28" Index="24576" SubIndex="1" />
+  <IOPort IOPortID="5721dc4f-d0be-419f-bff6-732dfd3f2d7d" Index="24577" SubIndex="1" />
+  <IOPort IOPortID="d653b7be-a0f6-458f-9a20-4661efef608d" Index="24576" SubIndex="3" />
+  <IOPort IOPortID="adbe2b96-cd34-4d17-b6cd-ab08c94c11a8" Index="24576" SubIndex="2" />
+  <IOAllocation Index="6656">
+    <IOEntry>
+      <IOPortReference IOPortID="87632876-2850-4bee-b2fa-3ac849f96e28" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="5721dc4f-d0be-419f-bff6-732dfd3f2d7d" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="d653b7be-a0f6-458f-9a20-4661efef608d" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="adbe2b96-cd34-4d17-b6cd-ab08c94c11a8" />
+    </IOEntry>
+  </IOAllocation>
+  <IOPort IOPortID="04b1f088-d98b-420c-9bb3-c919e5a4e370" Index="24578" SubIndex="1">
+    <SubIOPort IOPortID="29385d44-8b72-46e8-a99a-dee4a2e9eb99" />
+    <SubIOPort IOPortID="72b5aef7-1a91-4b8b-8d9d-b3b5dc778b2f" />
+    <SubIOPort IOPortID="aafc691a-ccd3-4df1-8ad6-6984a7ac53d5" />
+    <SubIOPort IOPortID="b3d81d58-5f66-4f33-9641-431593c2aff6" />
+    <SubIOPort IOPortID="e7c6af8e-d9cf-46f8-a708-2a7a42496acb" />
+    <SubIOPort IOPortID="16b13868-203b-454a-b640-63e16c1f7793" />
+    <SubIOPort IOPortID="0318af5a-87da-4037-95c2-1ccf5398b462" />
+    <SubIOPort IOPortID="f5b7ae5d-2192-4588-bedd-77fe65fff93f" />
+  </IOPort>
+  <IOPort IOPortID="4e447184-cd4e-4c2c-ab6d-cdac4a602dbe" Index="24578" SubIndex="2">
+    <SubIOPort IOPortID="4d4bdada-90e1-42a1-ad9e-b1232b7ba5b7" />
+    <SubIOPort IOPortID="89e97809-b0e3-465c-8e96-ffdff9d40ba4" />
+    <SubIOPort IOPortID="058ebdb1-a882-42e6-b656-77d48ff9d6d2" />
+    <SubIOPort IOPortID="911f6eba-dee2-42ca-8e65-42bebc01fabe" />
+  </IOPort>
+  <IOAllocation Index="6657">
+    <IOEntry>
+      <IOPortReference IOPortID="04b1f088-d98b-420c-9bb3-c919e5a4e370" />
+    </IOEntry>
+    <IOEntry>
+      <IOPortReference IOPortID="4e447184-cd4e-4c2c-ab6d-cdac4a602dbe" />
+    </IOEntry>
+  </IOAllocation>
+</Module>

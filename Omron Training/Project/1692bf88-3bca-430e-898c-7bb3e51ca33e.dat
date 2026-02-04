@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module VenderID="1" ProductCode="1262166" Revision="16777216" IONodeID="e3ba3621-62c4-40c2-a6e1-aa1c9280ccba" DeviceName="N5" SerialNo="0" IsEnabled="1">
+  <Parameter Index="20497" SubIndex="1" Value="0" />
+  <IOPort IOPortID="bef38bd0-e6a6-456a-abc2-a4c64068f25b" Index="28673" SubIndex="1">
+    <SubIOPort IOPortID="368e5c87-c377-42b9-bafc-e88ce94e369d" />
+    <SubIOPort IOPortID="77ff653e-eb8f-4ccb-b800-6e306e626e12" />
+    <SubIOPort IOPortID="667b41eb-f145-4a28-91fc-239858fd8c97" />
+    <SubIOPort IOPortID="d0fdaee5-b743-4ccb-a535-76879b841778" />
+    <SubIOPort IOPortID="4a89471f-48df-4195-85f4-e2c2904bf61d" />
+    <SubIOPort IOPortID="bab2c834-fbbc-47c6-92a2-9a2ed6da79dc" />
+    <SubIOPort IOPortID="51b90704-f271-4fff-b6fb-412019ae3143" />
+    <SubIOPort IOPortID="8b0a7044-595e-41f7-843c-a60a94a4cf26" />
+  </IOPort>
+  <IOAllocation Index="5632">
+    <IOEntry>
+      <IOPortReference IOPortID="bef38bd0-e6a6-456a-abc2-a4c64068f25b" />
+    </IOEntry>
+    <IOEntry BitLength="8" />
+  </IOAllocation>
+</Module>

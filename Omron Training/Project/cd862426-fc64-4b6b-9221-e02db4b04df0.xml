@@ -1,0 +1,4 @@
+[SLWD version=1.0]
+_EN=Variables
++GN=VAR_GLOBAL	GVT=GlobalNamespaceGroup
+++D=_sAXIS_REF	N=Master	AT=MC://_MC_AX[0]	RO=1	Const=1	G=VAR_GLOBAL

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module VenderID="1" ProductCode="1131586" Revision="16777216" IONodeID="a5e7b318-6dce-4cdb-9dcd-5927f6f56a1c" DeviceName="N4" SerialNo="0" IsEnabled="1">
+  <Parameter Index="20480" SubIndex="1" Value="3" />
+  <Parameter Index="20480" SubIndex="2" Value="0" />
+  <IOPort IOPortID="cd17c1b5-f6fc-49c2-a4b2-464729a1ab93" Index="24577" SubIndex="1">
+    <SubIOPort IOPortID="62eb9f1e-d48c-411e-8e7e-8882351a3262" />
+    <SubIOPort IOPortID="8d3d620d-9a4c-424d-b9b2-0e98eab47cc0" />
+    <SubIOPort IOPortID="541805a0-5d95-448b-913a-f87d6609418a" />
+    <SubIOPort IOPortID="74a25ecf-b227-4d2b-aa4a-2614c0b29aa8" />
+    <SubIOPort IOPortID="d29d2baa-15da-4dcf-b0a7-c977277c01cf" />
+    <SubIOPort IOPortID="0be5d49b-529b-4a74-827a-88dab81f800f" />
+    <SubIOPort IOPortID="dfdfb3ba-2a6b-4123-8720-4934c7b3d572" />
+    <SubIOPort IOPortID="d9e2411f-7224-4e14-996d-b119bca2237c" />
+  </IOPort>
+  <IOAllocation Index="6656">
+    <IOEntry>
+      <IOPortReference IOPortID="cd17c1b5-f6fc-49c2-a4b2-464729a1ab93" />
+    </IOEntry>
+    <IOEntry BitLength="8" />
+  </IOAllocation>
+</Module>

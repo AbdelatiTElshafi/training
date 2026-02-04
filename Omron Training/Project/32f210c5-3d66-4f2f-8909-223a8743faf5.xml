@@ -1,0 +1,12 @@
+[SLWD version=1.0]
+_EN=Variables
++GN=VAR	GVT=DefaultGroup
+++D=BOOL	N=m0	IV=False	G=VAR
+++D=MC_Power	N=master_enable	G=VAR
+++D=MC_MoveJog	N=master_jog	G=VAR
+++D=BOOL	N=Start	G=VAR
+++D=BOOL	N=Status	G=VAR
+++D=BOOL	N=error	G=VAR	Com=errorId
+++D=LREAL	N=speed	G=VAR
++GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
+++D=_sAXIS_REF	N=Master	Const=1	G=VAR_EXTERNAL

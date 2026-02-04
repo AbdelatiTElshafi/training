@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module VenderID="1" ProductCode="10498816" Revision="16842752" IONodeID="1d58060b-1738-426d-b90a-5423f9123c31" DeviceName="N1" SerialNo="0" IsEnabled="1">
+  <Feature Values="None" />
+  <PdoM PMIndex="6656" PMN="TxSlaves" PMIOD="I">
+    <Pdo PID="8d2d02d8-a88c-4e59-87b6-74ea74e71fdc" Index="24576" SIndex="1" Name="FSoEMaster_Instance0" DSC="" PBit="56" PD="I" PV="H" PBO="0" BTBL="56" LEMI="1" SPId="7c9444a5-7e78-4574-9791-8aec2d05a22b" PDT="ARRAY [0..6] OF BYTE" CipType="None" />
+    <Pdo PID="389766f0-0cc6-44a2-a7f0-1f17a0ef5b3e" Index="24576" SIndex="2" Name="FSoEMaster_Instance1" DSC="" PBit="48" PD="I" PV="H" PBO="56" BTBL="48" LEMI="2" SPId="13cb2978-877a-4c5e-929b-bef5d91777d1" PDT="ARRAY [0..5] OF BYTE" CipType="None" />
+    <Pdo PID="64611e70-b440-45a3-9925-1b68c5c188c1" Index="24576" SIndex="3" Name="Padding" DSC="" PBit="8" PD="I" PV="H" PBO="104" BTBL="8" LEMI="0" SPId="00000000-0000-0000-0000-000000000000" PDT="ARRAY [0..0] OF BYTE" CipType="None" />
+  </PdoM>
+  <PdoM PMIndex="5632" PMN="RxSlaves" PMIOD="O">
+    <Pdo PID="a06b7064-eee7-4750-8adb-f56783e2e099" Index="28672" SIndex="1" Name="FSoEMaster_Instance0" DSC="" PBit="56" PD="O" PV="H" PBO="0" BTBL="56" LEMI="1" SPId="989833c7-1c58-4b7f-91a9-dce5d2ba69de" PDT="ARRAY [0..6] OF BYTE" CipType="None" />
+    <Pdo PID="51dd7535-40dc-4943-b550-9684f5dcbe32" Index="28672" SIndex="2" Name="FSoEMaster_Instance1" DSC="" PBit="48" PD="O" PV="H" PBO="56" BTBL="48" LEMI="2" SPId="87632876-2850-4bee-b2fa-3ac849f96e28" PDT="ARRAY [0..5] OF BYTE" CipType="None" />
+    <Pdo PID="7eca3f86-cc6f-474d-bc21-03db27205d72" Index="28672" SIndex="3" Name="Padding" DSC="" PBit="8" PD="O" PV="H" PBO="104" BTBL="8" LEMI="0" SPId="00000000-0000-0000-0000-000000000000" PDT="ARRAY [0..0] OF BYTE" CipType="None" />
+  </PdoM>
+  <PdoM PMIndex="6657" PMN="TxVariables" PMIOD="I">
+    <Pdo PID="d30b0d87-4097-40cf-b9a9-718fb02f9b50" Index="24580" SIndex="1" Name="Safety CPU Status" DSC="Status of Safety CPU Unit for monitoring" PBit="16" PD="I" PV="V" PBO="112" BTBL="16" LEMI="2147483648" SPId="00000000-0000-0000-0000-000000000000" PDT="UINT" CipType="None">
+      <SubPort PID="94c26fd2-2752-419d-87c4-b39931825397" Name="Normal Operating" DSC="Safety program is running without any fault and all safety master connections are established" Offset="0" PD="I" BTBL="1" PDT="BOOL" PV="V" />
+      <SubPort PID="e40feb49-ca12-4046-b81b-a56d73354401" Name="Program Operating" DSC="Safety program is running" Offset="1" PD="I" BTBL="1" PDT="BOOL" PV="V" />
+      <SubPort PID="f12bb3d0-2c08-42d3-83ab-2718764bf54c" Name="Program No Fault" DSC="No system event more than minor fault occurs" Offset="2" PD="I" BTBL="1" PDT="BOOL" PV="V" />
+      <SubPort PID="5867d9ab-084e-4728-9ce9-6463210dca7c" Name="Safety Master Connection Status" DSC="All safety master connections are established" Offset="3" PD="I" BTBL="1" PDT="BOOL" PV="V" />
+      <SubPort PID="f06d0a00-2023-42dd-97d0-42d0f092bb92" Name="Reserved" DSC="" Offset="4" PD="I" BTBL="12" PDT="BOOL" PV="H" />
+    </Pdo>
+  </PdoM>
+  <PdoM PMIndex="5633" PMN="RxVariables" PMIOD="O" />
+</Module>
